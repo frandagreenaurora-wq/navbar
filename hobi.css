@@ -1,0 +1,78 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ffd6e8, #ffb5d7); /* GRADIENT PINK */
+}
+
+/* ====== Kotak Profil ====== */
+.profile-container {
+    width: 420px;
+    background-color: #ffe6f1; /* pink muda */
+    padding: 35px;
+    border-radius: 15px;
+    border: 2px solid #ffbdd7; /* pink pastel */
+    box-shadow: 0 4px 15px rgba(255, 136, 170, 0.3); /* pink shadow */
+    text-align: left;
+}
+
+/* ====== Foto Profil ====== */
+.profile-img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px;
+    border: 3px solid #ff94c2; /* lingkaran pink */
+}
+
+/* ====== Judul ====== */
+.profile-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #b03073; /* pink gelap */
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* ====== Biodata ====== */
+.profil-info {
+    font-size: 15px;
+    color: #8c1f5a; /* pink lebih tua */
+    line-height: 1.8;
+}
+
+/* Label kiri sejajar */
+.info-row {
+    display: flex;
+    margin-bottom: 6px;
+}
+
+.info-label {
+    width: 120px;
+    font-weight: 600;
+    color: #b03073;
+}
+
+/* ====== Tombol ====== */
+.btn-group a {
+    display: inline-block;
+    background-color: #ff8ec7; /* tombol pink */
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-top: 18px;
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+    margin-right: 10px;
+}
+
+.btn-group a:hover {
+    background-color: #ff6bb3; /* lebih gelap saat hover */
+    transform: scale(1.05);
+}

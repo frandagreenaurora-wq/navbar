@@ -1,0 +1,16 @@
+<html>
+<head>
+<title>Latihan HTML/CSS</title>
+<link href="hobi.css" rel="stylesheet">
+</head>
+<body>
+<div class="profile-container">
+<h2>My Skill</h2>
+<div class="profil-info>
+<span class="info-label">Memasak</span><br>
+<span class="info-label">Menonton Drama Korea</span><br>
+<span class="info-label">Bermain Game ML</span><br>
+<span class="info-label">Berolahraga Setiap Hari</span><br>
+</div>
+</body>
+</html>
